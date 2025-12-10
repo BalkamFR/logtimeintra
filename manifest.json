@@ -15,6 +15,8 @@
         "https://intra.42.fr/*",
         "https://profile.intra.42.fr/*",
         "https://profile-v3.intra.42.fr/*",
+	"https://projects.intra.42.fr/",
+	"https://projects.intra.42.fr/*",
         "https://projects.intra.42.fr/*",
         "https://elearning.intra.42.fr/*"
       ],
