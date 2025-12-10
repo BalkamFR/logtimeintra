@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "42 Dashboard Ultimate",
+  "version": "4.0",
+  "description": "Logtime, Wallet, Blackhole et Level sur toutes les pages Intra 42.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.intra.42.fr/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://intra.42.fr/*",
+        "https://profile.intra.42.fr/*",
+        "https://profile-v3.intra.42.fr/*",
+        "https://projects.intra.42.fr/*",
+        "https://elearning.intra.42.fr/*"
+      ],
+      "js": ["logtime.js"]
+    }
+  ]
+}
